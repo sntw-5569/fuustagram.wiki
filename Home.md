@@ -2,9 +2,8 @@
 development description
 
 ## what's fuustagram?
-- fuustagram is page generator for Member blog.
-- generate form KYZ member blog.
-- tribute from `Fuyuka Saitoh`.
+- "fuustagram" is KYZ Member's blog generator.
+- generate page is KYZ member blog in Author `Fuyuka Saitoh`
 
 ## Dev. Environment
 ### Develop tools
