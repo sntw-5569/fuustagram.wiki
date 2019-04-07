@@ -21,4 +21,10 @@ development description
 
 ### Serve side
 - Request API -> AWS（API Gateway, Lambda, DynamoDB）
-- 
+- Content Manager -> AWS（CloudFront, S3, Lambda, DynamoDB）
+  - scraping data in S3
+- Scraping -> Python 3.6 （urllib, BeautifulSoup）
+
+## Links
+
+more...
