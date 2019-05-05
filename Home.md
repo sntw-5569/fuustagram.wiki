@@ -25,5 +25,6 @@ development description
 - Scraping -> Python 3.6 （urllib, BeautifulSoup）
 
 ## Links
+[fuustagram](https://kyz.fuustagram.fun/)
 
 more...
